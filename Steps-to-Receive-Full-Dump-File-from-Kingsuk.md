@@ -33,3 +33,5 @@ Check whether the file is successfully copied
 
 ***
 **Step 6: Change File Ownership**
+
+<img width="722" height="230" alt="image" src="https://github.com/user-attachments/assets/9e485213-1cbc-43aa-a3d0-af4909444240" />
