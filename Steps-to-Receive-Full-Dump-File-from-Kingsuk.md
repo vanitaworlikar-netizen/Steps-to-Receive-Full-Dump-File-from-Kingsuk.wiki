@@ -20,7 +20,7 @@ Paste it into the Windows shared folder (e.g., sf_software) connected to your Li
 <img width="809" height="37" alt="image" src="https://github.com/user-attachments/assets/b477d630-8269-4f96-b58c-9b5bb9da8957" />
 
 ***
-**Step 4:Copy the file from the shared folder**
+**Step 4: Copy the dump file from the shared folder and paste it into the required Linux directory using the physical path.**
 
 <img width="687" height="23" alt="image" src="https://github.com/user-attachments/assets/822c72d7-2c7d-44de-a8ff-0e17a4765048" />
 
